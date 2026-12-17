@@ -575,7 +575,7 @@ export async function sendContactCampaignEmail(input: ContactCampaignEmail) {
     : `Useful Techly updates for ${input.company || input.name}`;
   const intro = isReminder
     ? `You reached out about ${input.service}. We are still ready to help you move from enquiry to a clear quotation and a practical install or build.`
-    : `Because you are already a Techly client, here is a short update on how we can keep supporting your business with software, IT support, automation and CCTV.`;
+    : `Because you are already a Techly client, here is a short update on how we can keep supporting your business with software, IT support, automation, CCTV and solar systems.`;
   const pitch = isReminder
     ? [
         "What we can do for you next:",
@@ -588,6 +588,7 @@ export async function sendContactCampaignEmail(input: ContactCampaignEmail) {
     : [
         "Ways we can keep helping:",
         "• Expand CCTV coverage, remote viewing or solar cameras",
+        "• Install solar panels, inverters and battery backup",
         "• Custom software and websites that match how you work",
         "• IT support, hosting and automation to reduce downtime",
         "",

@@ -28,8 +28,8 @@ export const defaultSiteMessage: SiteMessage = {
   id: "default",
   createdAt: "",
   kind: "promotion",
-  title: "Custom software, IT support and CCTV — quoted for your business",
-  body: "Techly builds software, websites, IT support, automation and CCTV around how you actually work. Spend a minute on a brief and we will come back with a practical quotation.",
+  title: "Software, IT support, CCTV and solar — quoted for your site",
+  body: "Techly builds software, websites and IT support, and installs CCTV and solar systems around how you actually work. Spend a minute on a brief and we will come back with a practical quotation.",
   active: true,
   sortOrder: 0,
 };

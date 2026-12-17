@@ -9,7 +9,7 @@ import { contactServiceHref, serviceCategories } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Software development, IT support, business automation, hosting and CCTV camera installations from Techly.",
+    "Software development, IT support, business automation, hosting, CCTV camera installations and solar system installation from Techly.",
 };
 
 export default function ServicesPage() {
@@ -40,8 +40,9 @@ export default function ServicesPage() {
               </h2>
               <p className="mt-5 text-base leading-relaxed text-white/80 sm:text-lg">
                 Software development, websites, IT support, Microsoft 365,
-                hosting, workflow automation, and CCTV camera installations —
-                the full Techly range, in one place.
+                hosting, workflow automation, CCTV camera installations, and
+                solar system installation — the full Techly range, in one
+                place.
               </p>
             </div>
           </Reveal>

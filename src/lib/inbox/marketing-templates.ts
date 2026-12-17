@@ -55,8 +55,18 @@ export const marketingTemplates = [
     subject: "A short update from Techly",
     heading: "How Techly can help this season",
     body: [
-      "Software, IT support, automation, and CCTV — we stay ready to quote clearly, install carefully, and support you after the work is done.",
+      "Software, IT support, automation, CCTV and solar systems — we stay ready to quote clearly, install carefully, and support you after the work is done.",
       "If something on your list needs attention, reply to this email and we will get back to you.",
+    ].join("\n\n"),
+  },
+  {
+    id: "solar_systems",
+    label: "Solar system installation",
+    subject: "Stay powered with a Techly solar system",
+    heading: "Solar panels, inverters and battery backup",
+    body: [
+      "Load shedding and rising grid costs do not have to stop the work. We design and install solar systems for homes and businesses — panels, inverters and battery backup, sized to your site.",
+      "Tell us about your property and we will recommend a practical system and a clear quotation.",
     ].join("\n\n"),
   },
   {

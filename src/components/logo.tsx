@@ -12,7 +12,7 @@ export function Logo({
     <span className={cn("inline-flex shrink-0 items-center", className)}>
       <Image
         src="/techly-badge.png"
-        alt="Techly — Software Development and IT Support"
+        alt="Techly — software, IT support and solar installations"
         width={compact ? 56 : 72}
         height={compact ? 56 : 72}
         className={cn(

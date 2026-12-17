@@ -34,10 +34,10 @@ function AuthLink({
   );
 }
 
-function navLabel(href: string, label: string, compact: boolean) {
-  if (!compact) return label;
+function shortNavLabel(href: string, label: string) {
   if (href === "/marketing") return "Marketing";
   if (href === "/career") return "Career";
+  if (href === "/profile") return "Profile";
   return label;
 }
 
@@ -96,34 +96,39 @@ export function Header({
           <Logo compact />
         </Link>
 
-        <nav className="hidden min-w-0 flex-1 items-center justify-center gap-1 lg:flex xl:gap-1.5">
+        <nav className="hidden min-w-0 flex-1 items-center justify-center gap-1 md:flex xl:gap-1.5">
           {items.map((item) => {
             const active =
               item.href === "/"
                 ? pathname === "/"
                 : pathname.startsWith(item.href);
-            const secondary =
-              item.label === "Approach" || item.label === "Our Profile";
+            const short = shortNavLabel(item.href, item.label);
 
             return (
               <Link
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "whitespace-nowrap rounded-full border px-2 py-1.5 text-xs font-medium transition xl:px-3 xl:text-sm",
-                  secondary && "hidden 2xl:inline-flex",
+                  "whitespace-nowrap rounded-full border px-2 py-1.5 text-[11px] font-medium transition xl:px-3 xl:text-sm",
                   active
                     ? "border-accent bg-accent text-black"
                     : "border-white/20 bg-white/5 text-white hover:border-accent/70 hover:bg-white/10",
                 )}
               >
-                {navLabel(item.href, item.label, true)}
+                {short === item.label ? (
+                  item.label
+                ) : (
+                  <>
+                    <span className="xl:hidden">{short}</span>
+                    <span className="hidden xl:inline">{item.label}</span>
+                  </>
+                )}
               </Link>
             );
           })}
         </nav>
 
-        <div className="ml-auto hidden shrink-0 items-center gap-1.5 lg:flex">
+        <div className="ml-auto hidden shrink-0 items-center gap-1.5 md:flex">
           {signedIn ? (
             <>
               <AuthLink href={dashboardHref}>{dashboardLabel}</AuthLink>
@@ -143,7 +148,7 @@ export function Header({
 
         <button
           type="button"
-          className="ml-auto inline-flex size-10 items-center justify-center rounded-full border border-white/20 text-white lg:hidden"
+          className="ml-auto inline-flex size-10 items-center justify-center rounded-full border border-white/20 text-white md:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
@@ -153,7 +158,7 @@ export function Header({
       </Container>
 
       {open ? (
-        <div className="border-t border-white/10 bg-black lg:hidden">
+        <div className="border-t border-white/10 bg-black md:hidden">
           <Container className="flex flex-col gap-1 py-4">
             {items.map((item) => (
               <Link

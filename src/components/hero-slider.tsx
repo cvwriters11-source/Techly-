@@ -32,7 +32,7 @@ export function HeroSlider() {
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
-      aria-label="Software development and IT support highlights"
+      aria-label="Software, IT support, CCTV and solar highlights"
     >
       <div className="pointer-events-none absolute bottom-[-10%] left-[-10%] h-[70%] w-[70%] bg-[radial-gradient(ellipse_at_center,rgba(18,200,176,0.18),transparent_60%)]" />
 

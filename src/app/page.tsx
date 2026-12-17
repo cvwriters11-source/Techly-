@@ -22,7 +22,7 @@ export default async function HomePage() {
             <SectionHeading
               eyebrow="About Us"
               title="Why Choose Techly?"
-              description="Techly provides managed IT support, custom software, hardware and cloud solutions for businesses across South Africa. Our team combines reliable remote services with practical onsite assistance, helping organisations improve security, efficiency and long-term scalability."
+              description="Techly provides managed IT support, custom software, CCTV and solar system installations for businesses and homes across South Africa. Our team combines reliable remote services with practical onsite work, helping you improve security, stay powered and keep operations running."
             />
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
@@ -60,12 +60,12 @@ export default async function HomePage() {
           <Reveal>
             <SectionHeading
               eyebrow="Our Services"
-              title="Software Development & IT Support Services"
-              description="At Techly, we bring together the best of technology to create smarter, more resilient businesses. From IT infrastructure and software development to cloud services, we deliver integrated systems that drive efficiency, reduce costs, and unlock new opportunities for growth."
+              title="Software, IT Support & Solar Systems"
+              description="At Techly, we bring together software, IT support and onsite installations. From custom systems and cloud services to CCTV and solar — panels, inverters and battery backup — we keep your business running and your premises powered."
             />
           </Reveal>
           <p className="mx-auto mt-5 max-w-3xl text-center text-white/75">
-            Our holistic approach ensures your business is protected and prepared for the future.
+            Software, support, CCTV and solar are planned around how your site actually runs.
           </p>
 
           <div className="mt-16 space-y-10">
@@ -169,7 +169,7 @@ export default async function HomePage() {
               <SectionHeading
                 eyebrow="Get In Touch"
                 title="How can we help you"
-                description="Need onsite IT support in Gauteng or remote technical assistance anywhere in South Africa? Contact Techly for practical guidance, responsive support and a solution tailored to your business."
+                description="Need onsite IT support, CCTV or a solar system in Gauteng, or remote technical assistance anywhere in South Africa? Contact Techly for practical guidance and a solution tailored to your site."
               />
               <div className="mt-8 flex justify-center">
                 <Button href="/contact">Reach out today</Button>

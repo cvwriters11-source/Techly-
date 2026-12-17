@@ -16,6 +16,7 @@ const servicePills = [
   "IT Support",
   "Business Automation",
   "CCTV Installations",
+  "Solar Installation",
 ];
 
 function shouldHidePopup(pathname: string) {

@@ -196,8 +196,18 @@ function mapContact(row: ContactRow): ContactRecord {
   };
 }
 
-function throwIfError(error: { message: string } | null) {
-  if (error) throw new Error(error.message);
+function throwIfError(error: { message: string; details?: string } | null) {
+  if (!error) return;
+  const causedBy = error.details
+    ?.split("\n")
+    .map((line) => line.trim())
+    .find((line) => line.startsWith("Caused by:"));
+  if (causedBy?.includes("ENOTFOUND")) {
+    throw new Error(
+      "The Supabase project in .env.local could not be found. Update NEXT_PUBLIC_SUPABASE_URL to a live project.",
+    );
+  }
+  throw new Error(causedBy?.replace(/^Caused by:\s*/, "") || error.message);
 }
 
 export async function saveTicket(

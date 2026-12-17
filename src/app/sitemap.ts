@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/it-support",
     "/services/business-automation",
     "/services/cctv-installations",
+    "/services/solar-system-installation",
     "/approach",
     "/profile",
     "/contact",

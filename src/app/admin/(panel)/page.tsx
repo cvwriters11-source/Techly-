@@ -39,7 +39,16 @@ function formatDashboardMoney(amount: number) {
 }
 
 export default async function AdminDashboardPage() {
-  const { tickets, contacts } = await listInbox();
+  let tickets: Awaited<ReturnType<typeof listInbox>>["tickets"] = [];
+  let contacts: Awaited<ReturnType<typeof listInbox>>["contacts"] = [];
+  try {
+    const inbox = await listInbox();
+    tickets = inbox.tickets;
+    contacts = inbox.contacts;
+  } catch {
+    tickets = [];
+    contacts = [];
+  }
   const stats = buildAdminRevenueStats(tickets, contacts);
   const openTickets = tickets.filter((ticket) => ticket.status !== "resolved");
   const openContacts = contacts.filter((contact) =>

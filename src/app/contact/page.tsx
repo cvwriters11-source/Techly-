@@ -58,8 +58,8 @@ export default async function ContactPage({
         <SectionHeading
           align="left"
           eyebrow="Contact"
-          title="Tell us what you want to build, fix or automate."
-          description="New work and existing clients can request a consultation here. Choose the service that fits, share a short brief, and we will come back with a practical next step."
+          title="Tell us what you want to build, fix, install or power."
+          description="New work and existing clients can request a consultation here. Choose software, IT support, CCTV or solar, share a short brief, and we will come back with a practical next step."
         />
         <div
           id="consult"

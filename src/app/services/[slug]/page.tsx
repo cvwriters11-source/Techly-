@@ -171,7 +171,7 @@ export default async function ServiceCategoryPage({ params }: Props) {
             <p className="mt-3 max-w-xl text-muted">
               {showCameraTypes
                 ? "Tell us about your site — indoor, outdoor, solar or remote — and we will recommend the right camera mix with recording and phone viewing."
-                : "Share the problem you are trying to solve and we will recommend a practical next step — build, support, automate, or a mix of all three."}
+                : "Share what you need and we will recommend a practical next step."}
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Button href={contactServiceHref(category.title)}>

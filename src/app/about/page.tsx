@@ -19,7 +19,7 @@ export default function AboutPage() {
             <SectionHeading
               eyebrow="About us"
               title="A technology company built around the way businesses actually operate."
-              description="Techly is a software development and IT support partner for organisations across South Africa. We combine custom software, remote support and practical onsite help so teams stay productive and systems stay reliable."
+              description="Techly is a software, IT support and solar installation partner for organisations across South Africa. We combine custom software, remote support, CCTV and solar systems so teams stay productive and sites stay powered."
             />
           </Reveal>
         </Container>
@@ -33,12 +33,13 @@ export default function AboutPage() {
                 Mission
               </p>
               <h2 className="mt-4 font-display text-2xl text-foreground">
-                Help businesses operate smarter through software, automation and dependable IT.
+                Help businesses operate smarter through software, automation, dependable IT and reliable power.
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-muted">
                 We exist to replace friction with systems: custom software that
-                fits the work, automation that removes repetitive tasks, and
-                support that keeps everything running.
+                fits the work, automation that removes repetitive tasks,
+                support that keeps everything running, and solar installations
+                that keep the lights on.
               </p>
             </article>
           </Reveal>
@@ -92,7 +93,7 @@ export default function AboutPage() {
             <SectionHeading
               eyebrow="Experience & expertise"
               title="Practical delivery across software, infrastructure and automation."
-              description="Our work covers custom web and mobile applications, business platforms, integrations, Microsoft 365 environments, cybersecurity, CCTV camera installations, and the workflows that sit between them."
+              description="Our work covers custom web and mobile applications, business platforms, integrations, Microsoft 365 environments, cybersecurity, CCTV camera installations, solar system installations, and the workflows that sit between them."
             />
           </Reveal>
           <Reveal delay={80}>

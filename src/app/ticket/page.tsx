@@ -6,7 +6,7 @@ import { getClientUser } from "@/lib/client-auth";
 export const metadata: Metadata = {
   title: "Log a Ticket",
   description:
-    "Log a software development or IT support ticket. New and existing clients can choose the problem they need help with.",
+    "Log a software, IT support, CCTV or solar system ticket. New and existing clients can choose the problem they need help with.",
 };
 
 export default async function TicketPage() {
@@ -19,7 +19,7 @@ export default async function TicketPage() {
           align="left"
           eyebrow="Log a Ticket"
           title="What can we help you with?"
-          description="New clients and existing clients can log a ticket here. Choose every problem that applies — software, IT support, hosting or automation — and we will get back to you."
+          description="New clients and existing clients can log a ticket here. Choose every problem that applies — software, IT support, hosting, automation, CCTV or solar — and we will get back to you."
         />
         <div className="mt-10 rounded-[1.8rem] border border-white/12 bg-[#0c0c0c] p-5 sm:p-8">
           <TicketForm

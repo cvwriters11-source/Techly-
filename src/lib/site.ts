@@ -2,11 +2,11 @@ export const site = {
   name: "Techly",
   legalName: "Techly PC (PTY) LTD",
   url: "https://techlypc.co.za",
-  tagline: "Custom Software & IT Solutions Built Around Your Business",
+  tagline: "Software, IT support and solar systems built around your business",
   headline: "BUILD. AUTOMATE. CONNECT. GROW.",
   description:
-    "Custom software development and business IT support for organisations across South Africa, with remote services nationwide and onsite assistance available in Gauteng.",
-  heroTitle: "Software Development & IT Support",
+    "Custom software, business IT support, CCTV and solar system installations for organisations across South Africa, with remote services nationwide and onsite assistance available in Gauteng.",
+  heroTitle: "Software, IT Support & Solar Systems",
   email: "info@techlypc.co.za",
   phoneDisplay: "+27 81 473 9459",
   phoneTel: "+27814739459",
@@ -74,6 +74,15 @@ export const heroSlides = [
       "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1400&q=80",
     imageAlt: "Security camera installed on a commercial building",
   },
+  {
+    eyebrow: "Solar",
+    title: "Solar System Installation",
+    text: "Panels, inverters and battery backup for homes and businesses — installed so you stay powered through load shedding and rely less on the grid.",
+    href: "/services/solar-system-installation",
+    image:
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&q=80",
+    imageAlt: "Solar panels installed across a rooftop",
+  },
 ] as const;
 
 export const heroActions = [
@@ -88,6 +97,10 @@ export const heroActions = [
   {
     label: "Software Development",
     href: "/services/software-development",
+  },
+  {
+    label: "Solar System Installation",
+    href: "/services/solar-system-installation",
   },
 ] as const;
 
@@ -104,7 +117,7 @@ export const whyChoose = [
   },
   {
     title: "Expertise That Drives Growth",
-    text: "Deep knowledge across IT, software and cloud solutions improves efficiency, enhances security, and creates scalable systems that support lasting success.",
+    text: "Deep knowledge across IT, software, cloud and solar installations improves efficiency, keeps sites powered, and creates systems that support lasting success.",
   },
   {
     title: "More Than Just a Service Provider",
@@ -190,6 +203,21 @@ export const homeServices = [
       "Indoor, outdoor and night-vision coverage",
       "Cabling, mounting and configuration",
       "Maintenance, repairs and camera upgrades",
+    ],
+  },
+  {
+    href: "/services/solar-system-installation",
+    title: "Solar System Installation",
+    text: "Techly installs solar power systems for homes and businesses — panels, inverters and battery backup — so your site stays powered when the grid drops and your energy costs come down.",
+    image:
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&q=80",
+    imageAlt: "Solar panels installed across a rooftop",
+    items: [
+      "Solar panel supply and roof or ground mounting",
+      "Inverter and battery backup systems",
+      "Hybrid, grid-tied and off-grid setups",
+      "Load-shedding backup for homes and businesses",
+      "Cabling, commissioning and system monitoring",
     ],
   },
 ] as const;
@@ -304,6 +332,26 @@ export const serviceCategories = [
       "Office, warehouse, retail and home sites",
       "Cabling, mounting and configuration",
       "Maintenance, repairs and camera upgrades",
+    ],
+  },
+  {
+    slug: "solar-system-installation",
+    href: "/services/solar-system-installation",
+    title: "Solar System Installation",
+    eyebrow: "Power",
+    summary:
+      "Solar panel, inverter and battery installations for homes and businesses that need reliable power and lower dependence on the grid.",
+    description:
+      "We design and install solar systems sized to your site — panels, inverters and battery backup — with the mounting, cabling and commissioning done properly. Built for South African homes, offices and premises that cannot stop when the power goes.",
+    items: [
+      "Solar panel supply and installation",
+      "Inverter and battery backup",
+      "Hybrid, grid-tied and off-grid systems",
+      "Load-shedding backup for homes and businesses",
+      "Roof and ground mounting",
+      "Cabling, commissioning and handover",
+      "System monitoring",
+      "Maintenance, repairs and upgrades",
     ],
   },
 ] as const;
@@ -427,6 +475,7 @@ export const serviceOptions = [
   "IT Support",
   "Business Automation",
   "CCTV Camera Installations",
+  "Solar System Installation",
   "Not sure — I need advice",
 ] as const;
 
@@ -523,12 +572,23 @@ export const ticketProblemGroups = [
     ],
   },
   {
+    category: "Solar System Installation",
+    intro: "Panels, inverters and battery backup for your home or business.",
+    problems: [
+      "I need a solar system installed",
+      "I need battery backup for load shedding",
+      "I need a quote for panels and an inverter",
+      "Existing solar is not performing or needs a repair",
+      "I need solar added to a new or existing site",
+    ],
+  },
+  {
     category: "Not sure yet",
     intro: "New clients can start here — we will help you choose the right path.",
     problems: [
       "I am not sure what I need — please advise me",
       "I want a consultation before we start",
-      "I need a quote for software or IT support",
+      "I need a quote for software, IT support or a solar system",
     ],
   },
 ] as const;
