@@ -85,14 +85,9 @@ export function SolarWelcome() {
               alt={slide.imageAlt}
               fill
               priority={index === 0}
-              className={slide.fit === "contain" ? "object-contain" : "object-cover"}
+              className="object-cover"
               sizes="(min-width: 1024px) 50vw, 100vw"
             />
-            {"credit" in slide && slide.credit ? (
-              <p className="absolute bottom-3 right-3 rounded-full bg-black/70 px-3 py-1 text-[10px] text-white/80">
-                {slide.credit}
-              </p>
-            ) : null}
           </div>
         </div>
 
