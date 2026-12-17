@@ -7,8 +7,27 @@ import { Menu, X } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { Container } from "@/components/ui/section";
 import { cn } from "@/lib/utils";
-import { nav } from "@/lib/site";
 import { signOutClient } from "@/app/auth/actions";
+
+const menu = [
+  { href: "/", label: "Home", short: "Home" },
+  { href: "/about", label: "About", short: "About" },
+  { href: "/services", label: "Services", short: "Services" },
+  { href: "/cctv", label: "CCTV Cameras Installation", short: "CCTV Cameras" },
+  { href: "/career", label: "Career coach", short: "Career" },
+  {
+    href: "/solar",
+    label: "Solar System Installation",
+    short: "Solar Systems",
+  },
+  { href: "/profile", label: "Our Profile", short: "Profile" },
+  { href: "/contact", label: "Contact", short: "Contact" },
+] as const;
+
+function isActive(pathname: string, href: string) {
+  if (href === "/") return pathname === "/";
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
 
 function AuthLink({
   href,
@@ -34,17 +53,9 @@ function AuthLink({
   );
 }
 
-function shortNavLabel(href: string, label: string) {
-  if (href === "/marketing") return "Marketing";
-  if (href === "/career") return "Career";
-  if (href === "/profile") return "Profile";
-  return label;
-}
-
 export function Header({
   signedIn,
   authMode = null,
-  marketingPublicEnabled = true,
   careerPublicEnabled = true,
 }: {
   signedIn: boolean;
@@ -74,11 +85,9 @@ export function Header({
   const secondaryLabel =
     authMode === "marketing" || authMode === "career" ? "Home" : "Log a ticket";
 
-  const items = nav.filter((item) => {
-    if (!marketingPublicEnabled && item.href === "/marketing") return false;
-    if (!careerPublicEnabled && item.href === "/career") return false;
-    return true;
-  });
+  const items = menu.filter(
+    (item) => careerPublicEnabled || item.href !== "/career",
+  );
 
   useEffect(() => {
     setOpen(false);
@@ -98,12 +107,7 @@ export function Header({
 
         <nav className="hidden min-w-0 flex-1 items-center justify-center gap-1 md:flex xl:gap-1.5">
           {items.map((item) => {
-            const active =
-              item.href === "/"
-                ? pathname === "/"
-                : pathname.startsWith(item.href);
-            const short = shortNavLabel(item.href, item.label);
-
+            const active = isActive(pathname, item.href);
             return (
               <Link
                 key={item.href}
@@ -115,11 +119,11 @@ export function Header({
                     : "border-white/20 bg-white/5 text-white hover:border-accent/70 hover:bg-white/10",
                 )}
               >
-                {short === item.label ? (
+                {item.short === item.label ? (
                   item.label
                 ) : (
                   <>
-                    <span className="xl:hidden">{short}</span>
+                    <span className="xl:hidden">{item.short}</span>
                     <span className="hidden xl:inline">{item.label}</span>
                   </>
                 )}
@@ -165,7 +169,12 @@ export function Header({
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-medium text-white hover:border-accent/70 hover:bg-white/10"
+                className={cn(
+                  "rounded-full border px-4 py-2.5 text-sm font-medium",
+                  isActive(pathname, item.href)
+                    ? "border-accent bg-accent text-black"
+                    : "border-white/20 bg-white/5 text-white hover:border-accent/70 hover:bg-white/10",
+                )}
               >
                 {item.label}
               </Link>
