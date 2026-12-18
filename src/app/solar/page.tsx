@@ -4,7 +4,7 @@ import { SolarWelcome } from "@/components/solar/solar-welcome";
 export const metadata: Metadata = {
   title: "Solar System Installation",
   description:
-    "A walk through a Techly solar installation: crews on large commercial roofs and ground-mounted arrays, then the inverter.",
+    "A walk through a Techly solar installation: the crew in uniform, from loading the panels to fastening them on the roof.",
 };
 
 export default function SolarPage() {

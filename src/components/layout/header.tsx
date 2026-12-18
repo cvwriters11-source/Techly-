@@ -14,7 +14,6 @@ const menu = [
   { href: "/about", label: "About", short: "About" },
   { href: "/services", label: "Services", short: "Services" },
   { href: "/cctv", label: "CCTV Cameras Installation", short: "CCTV Cameras" },
-  { href: "/career", label: "Career coach", short: "Career" },
   {
     href: "/solar",
     label: "Solar System Installation",
