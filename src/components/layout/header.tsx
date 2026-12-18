@@ -55,7 +55,6 @@ function AuthLink({
 export function Header({
   signedIn,
   authMode = null,
-  careerPublicEnabled = true,
 }: {
   signedIn: boolean;
   authMode?: "client" | "marketing" | "career" | null;
@@ -84,9 +83,7 @@ export function Header({
   const secondaryLabel =
     authMode === "marketing" || authMode === "career" ? "Home" : "Log a ticket";
 
-  const items = menu.filter(
-    (item) => careerPublicEnabled || item.href !== "/career",
-  );
+  const items = menu;
 
   useEffect(() => {
     setOpen(false);
