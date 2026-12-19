@@ -19,7 +19,6 @@ const menu = [
     label: "Solar System Installation",
     short: "Solar Systems",
   },
-  { href: "/profile", label: "Our Profile", short: "Profile" },
   { href: "/contact", label: "Contact", short: "Contact" },
 ] as const;
 
